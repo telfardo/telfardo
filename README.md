@@ -1,4 +1,4 @@
-https://telfardo.com
+## Telfardo
 
 Affordable websites, apps, and AI tools for small businesses, creators, and people working with limited budgets.
 
